@@ -1,0 +1,18 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Node (if tooling is used)
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Cache
+.cache/
+.tmp/
